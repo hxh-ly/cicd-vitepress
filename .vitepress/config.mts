@@ -73,33 +73,134 @@ const leetdCode = [
   { text: "滑动窗口", link: "leetcode/window/index" },
   { text: "二分查找", link: "leetcode/search/index" },
 ];
-const backEndConfig = [
-  { text:'体系架构',link:'back-end/system-architecture' },
-  {text:'Linux',link:'back-end/linux' },
-  { text: "NodeJS", link: "back-end/index" },
-  {text:'Express',link:'back-end/express'},
-  { text: "Redis", link: "back-end/redis" },
-  {text:'限流',link:'back-end/rateLimit'},
-  { text: "身份认证与安全", link: "back-end/身份认证" },
-  { text: "Nest文件上传", link: "back-end/nest_upload" },
-  { text: "Nest", link: "back-end/nest" },
-  { text: "Nest 微服务", link: "back-end/nest-micro" },
-  { text:'SQL',link:'back-end/sql' },
-  { text: "SQL 索引", link: "back-end/sql-index" },
-  { text: "SQL 锁机制", link: "back-end/sql-lock" },
-  { text: "SQL 主从复制", link: "back-end/sql-master-slave" },
-  { text: "Docker", link: "back-end/docker" },
-  { text: "deploy", link: "back-end/deploy" },
-  { text: "消息队列", link: "back-end/mq" },
-  { text: "IoT 与 MQTT", link: "back-end/IOT" },
-  { text: "Puppeteer并发打印服务", link: "back-end/project-puppeteer" },
-  {text:'分布式事务',link:'back-end/distributed-transaction'},
+const backEndSidebarConfig = [
+  {
+    text: "基础与架构",
+    collapsed: false,
+    items: [
+      { text: "体系架构", link: "back-end/system-architecture" },
+      { text: "Linux", link: "back-end/linux" },
+      { text: "身份认证与安全", link: "back-end/身份认证" },
+      { text: "限流", link: "back-end/rateLimit" },
+      { text: "分布式事务", link: "back-end/distributed-transaction" },
+    ],
+  },
+  {
+    text: "Node.js 与服务端框架",
+    collapsed: false,
+    items: [
+      { text: "NodeJS", link: "back-end/index" },
+      { text: "Express", link: "back-end/express" },
+      { text: "Nest", link: "back-end/nest" },
+      { text: "Nest 微服务", link: "back-end/nest-micro" },
+      { text: "Nest 文件上传", link: "back-end/nest_upload" },
+      { text: "Puppeteer 并发打印服务", link: "back-end/project-puppeteer" },
+    ],
+  },
+  {
+    text: "SQL 数据库",
+    collapsed: false,
+    items: [
+      {
+        text: "MySQL",
+        collapsed: false,
+        items: [
+          { text: "SQL 与 MySQL 体系", link: "back-end/sql" },
+          { text: "MySQL 索引", link: "back-end/sql-index" },
+          { text: "MySQL 锁机制", link: "back-end/sql-lock" },
+          { text: "MySQL 主从复制", link: "back-end/sql-master-slave" },
+        ],
+      },
+      {
+        text: "PostgreSQL",
+        collapsed: false,
+        items: [
+          { text: "PG 架构与存储原理", link: "back-end/pg/architecture" },
+          { text: "PG MVCC、Vacuum 与优化", link: "back-end/pg/mvcc-vacuum" },
+          { text: "PG 索引与执行计划调优", link: "back-end/pg/index-tuning" },
+          { text: "PG 日常用法与特色能力", link: "back-end/pg/usage" },
+          { text: "PG vs MySQL 深度对比", link: "back-end/pg/vs-mysql" },
+        ],
+      },
+    ],
+  },
+  {
+    text: "缓存、消息队列与 IoT",
+    collapsed: false,
+    items: [
+      { text: "Redis", link: "back-end/redis" },
+      { text: "消息队列", link: "back-end/mq" },
+      { text: "IoT 与 MQTT", link: "back-end/IOT" },
+    ],
+  },
+  {
+    text: "容器与部署",
+    collapsed: false,
+    items: [
+      { text: "Docker", link: "back-end/docker" },
+      { text: "Deploy / CI-CD", link: "back-end/deploy" },
+    ],
+  },
+];
+
+const backEndNavConfig = [
+  {
+    text: "基础与架构",
+    items: [
+      { text: "体系架构", link: "back-end/system-architecture" },
+      { text: "Linux", link: "back-end/linux" },
+      { text: "身份认证与安全", link: "back-end/身份认证" },
+      { text: "限流", link: "back-end/rateLimit" },
+      { text: "分布式事务", link: "back-end/distributed-transaction" },
+    ],
+  },
+  {
+    text: "Node.js 与框架",
+    items: [
+      { text: "NodeJS", link: "back-end/index" },
+      { text: "Express", link: "back-end/express" },
+      { text: "Nest", link: "back-end/nest" },
+      { text: "Nest 微服务", link: "back-end/nest-micro" },
+      { text: "Nest 文件上传", link: "back-end/nest_upload" },
+      { text: "Puppeteer 并发打印服务", link: "back-end/project-puppeteer" },
+    ],
+  },
+  {
+    text: "SQL 数据库（MySQL）",
+    items: [
+      { text: "SQL 与 MySQL 体系", link: "back-end/sql" },
+      { text: "MySQL 索引", link: "back-end/sql-index" },
+      { text: "MySQL 锁机制", link: "back-end/sql-lock" },
+      { text: "MySQL 主从复制", link: "back-end/sql-master-slave" },
+    ],
+  },
+  {
+    text: "SQL 数据库（PostgreSQL）",
+    items: [
+      { text: "PG 架构与存储原理", link: "back-end/pg/architecture" },
+      { text: "PG MVCC、Vacuum 与优化", link: "back-end/pg/mvcc-vacuum" },
+      { text: "PG 索引与执行计划调优", link: "back-end/pg/index-tuning" },
+      { text: "PG 日常用法与特色能力", link: "back-end/pg/usage" },
+      { text: "PG vs MySQL 深度对比", link: "back-end/pg/vs-mysql" },
+    ],
+  },
+  {
+    text: "中间件与部署",
+    items: [
+      { text: "Redis", link: "back-end/redis" },
+      { text: "消息队列", link: "back-end/mq" },
+      { text: "IoT 与 MQTT", link: "back-end/IOT" },
+      { text: "Docker", link: "back-end/docker" },
+      { text: "Deploy / CI-CD", link: "back-end/deploy" },
+    ],
+  },
 ];
 
 const mobileConfig = [
   { text: "web-适配", link: "mobile/rem.md" },
   { text: "小程序", link: "mobile/mini-app.md" },
   { text: "electron", link: "electron/index.md" },
+  { text: "鸿蒙 HarmonyOS 7 架构与面试速通", link: "mobile/harmony-os7" },
 ];
 const htmlConfig = [{ text: "html", link: "interview/html-interview" }];
 const microFrontend = [
@@ -151,6 +252,14 @@ const AiConfig = [
     link: "ai/agent-memory",
   },
 ];
+const K8sConfig = [
+  { text: "01. 介绍与核心概念", link: "k8s/intro" },
+  { text: "02. 核心架构与运行原理", link: "k8s/system-architecture" },
+  { text: "03. 核心配置与 YAML 实战", link: "k8s/config" },
+  { text: "04. 初始化、部署与发布更新", link: "k8s/deploy-init" },
+  { text: "05. 日常排障指南", link: "k8s/troubleshooting" },
+  { text: "06. 进阶实战与最佳实践", link: "k8s/advanced" },
+];
 export default withMermaid(
   defineConfig({
     vite: {
@@ -168,10 +277,14 @@ export default withMermaid(
       },
       nav: [
         { text: "AI", link: "ai/interview" },
+        {
+          text: "K8s",
+          items: K8sConfig,
+        },
         { text: "作品集", link: "/project/" },
         {
           text: "后端",
-          items: backEndConfig,
+          items: backEndNavConfig,
         },
         {
           text: "前端基础",
@@ -211,8 +324,12 @@ export default withMermaid(
           items: AiConfig,
         },
         {
+          text:'K8s',
+          items:K8sConfig
+        },
+        {
           text: "后端",
-          items: backEndConfig,
+          items: backEndSidebarConfig,
         },
         {
           text: "前端工程化",
