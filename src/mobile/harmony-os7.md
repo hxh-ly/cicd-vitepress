@@ -23,7 +23,7 @@ outline: [2, 3]
 
 ## 二、整体架构：四层 + 两底座
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MjRmYjZmZTE5NjY5YWVlY2QzNWZkMTc4N2Q5NTQ3MzBfNWMyODRhZTc4ODk0NzhjMjMyYTFiOTFjOGIxOTUyMTBfSUQ6NzcyMjMzMTA5MjM1Njc0NjU0MV8xNzk3OTk4MDE5OjE3OTgwODQ0MTlfVjM)
+![HarmonyOS 7 整体架构](./img/harmony-os7-01.png)
 
 官方一直讲「分层设计」，但面试只背四层名字不够，要能说清**每层负责什么、不负责什么**。这条边界意识是区分「用过鸿蒙」和「懂鸿蒙」的关键。
 
@@ -87,7 +87,7 @@ sa_main → DoStartSAProcess（解析 profile）→ AddSystemProcess 注册进�
 
 ## 五、点击图标 → 拉起进程 → 首帧
 
-![Image](https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZjEwZTI3YTQwODc4OGU2Zjk2MjYzMDkwNjJhZTYzYjFfOTgwY2RiZWNhYmNkYjZhYWE4OGE3NjM1OGIwMDA2NDlfSUQ6NzcyMjMzMTA5MTUyMDI3NzczNl8xNzk3OTk4MDE5OjE3OTgwODQ0MTlfVjM)
+![HarmonyOS 7 点击图标到首帧启动流程](./img/harmony-os7-02.png)
 
 这是鸿蒙面试的「必考题」，也是最能体现深度的一题。标准答法分三层：**进程启动 → AbilityStage 启动 → UIAbility 启动**，对应六个动作。
 
